@@ -4,16 +4,11 @@
 
 ## 📂 Models Gallery
 
-| 3D Model | Software | Type | Description |
-| :--- | :---: | :---: | :--- |
-| **Arduino Uno** | Autodesk Fusion | Electronics | Arduino UNO board model |
-| **Cardan** | SolidWorks | Mechanism | Functional design of a universal joint (Cardan) for power transmission |
-| **Custom mini Keyboard** | Autodesk Fusion | Electronics | Circuit design (KiCAD) and custom keyboard case |
-| **Meshtastic/Meshcore Device Cases** (📌 in progress) | Autodesk Fusion | Electronics | Cases for some models of Meshtastic/Meshcore devices |
-| **ESP32 Deauther/Marauder Cases** (📌 in progress) | Autodesk Fusion | Electronics | Cases for a ESP32 Deauther & Marauder (Cybersecurity device) |
-| **Pwnagotchi Cases** (📌 in progress) | Autodesk Fusion | Electronics | Cases for a Pwnagotchi with Raspberry Pi Zero 2 W (Cybersecurity device) |
-| **Cyber Deck** (📌 in progress) | Autodesk Fusion | Mechanism | A custom portable mini PC case |
-
+|Type of models | 3D Models | 
+| :--- | :---: |
+| **Electronics** | Arduino UNO model & case, Raspberry Pi Zero 2W case, Custom Keyboard |
+| **Cybersecurity** | Pwnagotchi case, Marauder case, Deauther case, BlueJammer case | 
+| **Mechanical** | Cardan, Cyberdeck |
 <br>
 
 ## 🎨 Design Tools
