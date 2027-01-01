@@ -6,8 +6,8 @@
 
 |Type of models | 3D Models | 
 | :--- | :---: |
-| **Electronics** | Arduino UNO model & case, Raspberry Pi Zero 2W case, Custom Keyboard |
-| **Cybersecurity** | Pwnagotchi case, Marauder case, Deauther case, BlueJammer case | 
+| **Electronics (Cybersecurity, Boards, LoRa Mesh)** | Arduino UNO model & case, Raspberry Pi Zero 2W case, Custom Keyboard, Pwnagotchi case, Marauder case, Deauther case, BlueJammer case, Mesh boards cases |
+| **Biomedical** | Biomechanical foot | 
 | **Mechanical** | Cardan, Cyberdeck |
 <br>
 
